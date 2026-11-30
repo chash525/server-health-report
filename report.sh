@@ -14,4 +14,4 @@ echo "== Memory =="
 free -h
 
 echo "== Top processes =="
-ps -eo pid,com,%cpu --sort=-%cpu | head -5
+ps -eo pid,comm,%cpu --sort=-%cpu | head -6
